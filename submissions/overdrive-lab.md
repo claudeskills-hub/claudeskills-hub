@@ -20,11 +20,11 @@ Overdrive Lab connects Claude Code to a brand's existing social workspace throug
 
 ### Installation
 
-Follow the [official setup guide](https://overdrivelab.com/agents) to connect Claude Code. In Claude Code, open `/mcp`, select `overdrive-lab`, and authenticate with your Overdrive Lab account. The [Claude Code skill instructions](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md) cover approval and scheduling in more detail.
+Follow the [official Claude Code setup guide](https://overdrivelab.com/claude-code) to connect Claude Code. In Claude Code, open `/mcp`, select `overdrive-lab`, and authenticate with your Overdrive Lab account. The [Claude Code skill instructions](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/claude-code/overdrive-lab/SKILL.md) cover approval and scheduling in more detail.
 
 ### Examples
 
-- “Draft a launch announcement for LinkedIn and Bluesky, and show me both versions for review.”
+- “Draft a launch announcement for X and Bluesky, and show me both versions for review.”
 - “Schedule the approved launch post for Friday morning on the connected account.”
 
 ### Category
